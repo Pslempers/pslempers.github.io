@@ -20,23 +20,27 @@ var userInput;
 
 if (confirm("Do you like to code?"))
 {
-    userInput = prompt("Me too! What's your name?");
-    console.log("Nice to meet you, " + userInput);
+  userInput = prompt("Me too! What's your name?");
+  console.log("Nice to meet you, " + userInput);
 } 
 
 else {
-    console.log("No problem. I can do it for you!");
+  console.log("No problem. I can do it for you!");
 }
 ```
-## Languages I'm Learning:
+## Tech Stacks I've Learned:
 
-| Language | Interest |
+| Stack | Interest |
 | -------- | -------- |
-| HTML | Love how it's structured! |
-| CSS | Love how it looks! |
-| JavaScript | Love how it works! |
-| PHP | Love how it's organized! |
-| C# | Love how it runs! |
+| LAMP | My Favourite |
+| MERN | Getting into it |
+| ASP.NET | Tough on Mac, but not impossible! |
+
+## My Codepen:
+
+Loving getting into Codepen. I'm excited to continue building and testing features here.
+
+[See pslempers on Codepen](https://codepen.io/pslempers)
 
 ## Projects Prior to College:
 
