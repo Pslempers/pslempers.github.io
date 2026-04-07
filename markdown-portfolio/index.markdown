@@ -6,12 +6,10 @@
 
 ## Home
 
-## What is this?
+## My Goal
 
-This is my Markdown Portfolio's Home page.
-
-The goal of this page is to display an understanding of the Markup Language.
-It's great to see that this language is so "bare-bones", I can basically just ***write***.
+My goal is to learn to build useful applications and reach a MVP while the idea is fresh.
+In the next year, I plan to gain the ability to just ***make***.
 
 I'm a student at Humber Polytechnic in the Web Development Grad Certificate program.
 
